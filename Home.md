@@ -7,34 +7,34 @@ This space is dedicated to tracking great sports content — from player stats a
 <h2 data-start="412" data-end="435">📋 Table of Contents</h2>
 <ul data-start="437" data-end="747">
 <li data-start="437" data-end="467">
-<p data-start="439" data-end="467"><a data-start="439" data-end="467" class="" rel="noopener" href="#basketball">🏀 Basketball</a></p>
+<p data-start="439" data-end="467"><a data-start="439" data-end="467" class="" rel="noopener" href="#-basketball">🏀 Basketball</a></p>
 </li>
 <li data-start="468" data-end="494">
-<p data-start="470" data-end="494"><a data-start="470" data-end="494" class="" rel="noopener" href="#football">🏈 Football</a></p>
+<p data-start="470" data-end="494"><a data-start="470" data-end="494" class="" rel="noopener" href="#-football">🏈 Football</a></p>
 </li>
 <li data-start="495" data-end="516">
-<p data-start="497" data-end="516"><a data-start="497" data-end="516" class="" rel="noopener" href="#soccer">⚽ Soccer</a></p>
+<p data-start="497" data-end="516"><a data-start="497" data-end="516" class="" rel="noopener" href="#-soccer">⚽ Soccer</a></p>
 </li>
 <li data-start="517" data-end="542">
-<p data-start="519" data-end="542"><a data-start="519" data-end="542" class="" rel="noopener" href="#baseball">⚾ Baseball</a></p>
+<p data-start="519" data-end="542"><a data-start="519" data-end="542" class="" rel="noopener" href="#-baseball">⚾ Baseball</a></p>
 </li>
 <li data-start="543" data-end="565">
-<p data-start="545" data-end="565"><a data-start="545" data-end="565" class="" rel="noopener" href="#hockey">🏒 Hockey</a></p>
+<p data-start="545" data-end="565"><a data-start="545" data-end="565" class="" rel="noopener" href="#-hockey">🏒 Hockey</a></p>
 </li>
 <li data-start="566" data-end="600">
-<p data-start="568" data-end="600"><a data-start="568" data-end="600" class="" rel="noopener" href="#other-sports">🏁 Other Sports</a></p>
+<p data-start="568" data-end="600"><a data-start="568" data-end="600" class="" rel="noopener" href="#-other-sports">🏁 Other Sports</a></p>
 </li>
 <li data-start="601" data-end="637">
-<p data-start="603" data-end="637"><a data-start="603" data-end="637" class="" rel="noopener" href="#documentaries">🎥 Documentaries</a></p>
+<p data-start="603" data-end="637"><a data-start="603" data-end="637" class="" rel="noopener" href="#-documentaries">🎥 Documentaries</a></p>
 </li>
 <li data-start="638" data-end="658">
-<p data-start="640" data-end="658"><a data-start="640" data-end="658" class="" rel="noopener" href="#books">📚 Books</a></p>
+<p data-start="640" data-end="658"><a data-start="640" data-end="658" class="" rel="noopener" href="#-books">📚 Books</a></p>
 </li>
 <li data-start="659" data-end="717">
-<p data-start="661" data-end="717"><a data-start="661" data-end="717" class="" rel="noopener" href="#timeline-of-major-events">📅 Timeline of Major Events</a></p>
+<p data-start="661" data-end="717"><a data-start="661" data-end="717" class="" rel="noopener" href="#-timeline-of-major-events">📅 Timeline of Major Events</a></p>
 </li>
 <li data-start="718" data-end="747">
-<p data-start="720" data-end="747"><a data-start="720" data-end="747" class="" rel="noopener" href="#to-do-list">✅ To-Do List</a></p>
+<p data-start="720" data-end="747"><a data-start="720" data-end="747" class="" rel="noopener" href="#-to-do-list">✅ To-Do List</a></p>
 </li>
 </ul>
 <hr data-start="749" data-end="752">

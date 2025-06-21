@@ -8,8 +8,8 @@ Short intro paragraph about this topic.
 
 ## Timeline / Key Events
 
-| Year | Event |
-|------|-------|
+| Year | Champion | NL Highest WAR| AL Highest WAR | Teams| | | Players | | | | | | Coaches | | | Games/Moments
+|------|-------|------|-------|------|-------|------|-------|------|-------|------|-------|------|-------|------|-------|------|
 
 ---
 

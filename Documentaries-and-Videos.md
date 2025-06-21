@@ -3,12 +3,11 @@
 ## College Football
 
 ### Youtube Season Recaps
- -  
 
 | Channel | Description | Years | Notes |
 |------|-------|------|-------|
 | [JT-Law](https://www.youtube.com/@jlawIII/videos?view=0&sort=dd&shelf_id=2)| 2 hour season recaps| 2006-2012| Missing 2010|
-|------|-------|------|-------|
+| [JTproductions] (https://www.youtube.com/playlist?list=PLut6tvJXUJt_2314Vu51PUTb5epxqQwuR)| 30 Min to 2 hour season recaps| 2005-2024|-------|
 |------|-------|------|-------|
 
 ---

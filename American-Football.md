@@ -1,32 +1,10 @@
 # American Football
 
-## Overview
+## 🏈 🇺🇸 [NFL](NFL)  
+## 🏈 🇺🇸 [NCAA Football](NCAA-Football)  
+## 🏈 🇺🇸 [UFL](UFL)  
+## 🏈 🇨🇦  [CFL](CFL)  
 
-Short intro paragraph about this topic.
 
----
+## Sport Founding
 
-## Timeline / Key Events
-
-| Year | Event |
-|------|-------|
-
----
-
-## Major Figures / Contributors
-
-- Person A
-- Person B
-- Organization X
-
----
-
-## Impact on Sport
-
-Brief analysis of why this topic matters.
-
----
-
-## Sources / Further Reading
-
-- [Link to article 1](#)

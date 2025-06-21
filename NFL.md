@@ -9,6 +9,7 @@ Short intro paragraph about this topic.
 ## Yearly Schedule
 
 Sept-Dec Regular Season 
+
 Jan-Feb Playoffs
 
 ---

@@ -1,8 +1,9 @@
 # 🏆 Sports Wiki
 
+## 🏠 [Home](Home)
 ---
 
-## 🎮 Section 1: Individual Sports
+## 🎮 Individual Sports
 
 - 🏈 [American Football](American-Football)
 - 🏀 [Basketball](Basketball)

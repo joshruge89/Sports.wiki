@@ -1,6 +1,32 @@
+# Other Sports
 
-## 🏁 Other Sports
+## Overview
 
-- Olympic Highlights
-- Track & Field Legends
-- eSports — League of Legends, Dota, CS:GO
+Short intro paragraph about this topic.
+
+---
+
+## Timeline / Key Events
+
+| Year | Event |
+|------|-------|
+
+---
+
+## Major Figures / Contributors
+
+- Person A
+- Person B
+- Organization X
+
+---
+
+## Impact on Sport
+
+Brief analysis of why this topic matters.
+
+---
+
+## Sources / Further Reading
+
+- [Link to article 1](#)

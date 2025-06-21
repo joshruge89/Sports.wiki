@@ -3,7 +3,7 @@
 -  [NBA](NBA)  
 -  [NCAA Basketball](NCAA-Basketball)  
 -  [NBA G League](NBA-G-League)  
--  [CFL](CFL)  
+-  [International Basketball](International-Basketball)  
 
 
 ## Sport Founding

@@ -1,6 +1,9 @@
 # 🏆 Sports Wiki
 
+---
+
 ## 🏠 [Home](Home)
+
 ---
 
 ## 🎮 Individual Sports
@@ -12,12 +15,6 @@
 - ⚽ [Soccer](Soccer)
 - 🥊 [Boxing](Boxing)
 - 🥋 [MMA](MMA)
-- 🎾 [Tennis](Tennis)
-- 🏎️ [Motorsports](Motorsports)
-- 🏐 [Volleyball](Volleyball)
-- 🏉 [Rugby](Rugby)
-- 🏇 [Horseracing](Horseracing)
-- ⛳ [Golf](Golf)
 - 🏅 [Olympic Sports](Olympic-Sports)
 - 🏁 [Other Sports](Other-Sports)
 

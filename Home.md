@@ -13,12 +13,6 @@ Welcome to the Sports Wiki! This project tracks sports information, history, doc
 - ⚽ [Soccer](Soccer)  
 - 🥊 [Boxing](Boxing)  
 - 🥋 [MMA](MMA)  
-- 🎾 [Tennis](Tennis)  
-- 🏎️ [Motorsports](Motorsports)  
-- 🏐 [Volleyball](Volleyball)  
-- 🏉 [Rugby](Rugby)  
-- 🏇 [Horseracing](Horseracing)  
-- ⛳ [Golf](Golf)  
 - 🏅 [Olympic Sports](Olympic-Sports)  
 - 🏁 [Other Sports](Other-Sports)
 

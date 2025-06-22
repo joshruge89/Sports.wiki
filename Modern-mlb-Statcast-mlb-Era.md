@@ -1,7 +1,6 @@
 ## ⚙️ 9️⃣ Modern Era / Statcast Era 2016–present
 
 * Statcast, launch angle revolution
-
 * Record HRs
 
 * Defensive shifts banned (2023)

@@ -1,11 +1,3 @@
-# American Football
-
-## Overview
-
-Short intro paragraph about this topic.
-
----
-
 ## Yearly Schedule
 
 Sept-Dec Regular Season 

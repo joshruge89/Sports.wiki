@@ -33,3 +33,4 @@ Oct Playoffs
 - [WWII / Post-War Baseball (1942–1960)](WWII-Post-War-Baseball)
 - [Live-Ball Era (1920–1941)](Live-Ball-Era)
 - [Dead-Ball Era (1901–1919)](Dead-Ball-Era)
+- [Pre-Modern Era (1840's–1900)](Pre-Ball-Era)

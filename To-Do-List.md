@@ -21,6 +21,10 @@
 - [ ] Add pages about league expansion / contraction
 - [ ] Build "Sports Law & Legal Cases" page
 - [ ] Add "Technology Innovations" timeline
+- [ ] worst teams ever
+- [ ] hisotry of expansion
+- [ ] dynasties
+- [ ] 
 
 ## Section 3: Documentaries & Videos
 

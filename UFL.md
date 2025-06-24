@@ -1,8 +1,8 @@
 ## Yearly Schedule
 
-Apr-Sept Regular Season 
+Mar-May Regular Season 
 
-Oct Playoffs
+Jun Playoffs
 
 ---
 

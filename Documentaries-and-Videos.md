@@ -65,13 +65,20 @@
 |[]()| | | |
 |[]()| | | |
 
+### Official History Documentaries
+
+| Channel | Description | Years | Notes |
+|------|-------|------|-------|
+|[NBA Greatest Moments](https://www.youtube.com/watch?app=desktop&v=BsHvNfkF424&ab_channel=ginoongkamote)| 1 hour highlights | 1946-2006| |
+|[NBA 25th Anniversary video](https://www.youtube.com/watch?v=Lhgru71MNeo&list=WL&index=3&ab_channel=1avardac)| | 25 years - the NBA story (1946-1970) | |
+
 ### Other History Documentaries
 
 | Channel | Description | Years | Notes |
 |------|-------|------|-------|
 |[]()| | | |
-|[]()| | | |
-|[]()| | | |
+|[HBO Doc on Youtube](https://www.youtube.com/watch?v=CVKMScsG9GQ&ab_channel=So.Cal.Sports%2CEtc.)| The History of the NBA - 1990 | 1949-1990 | HBO Doc made in 1990 |
+
 
 ### Full Games Official
 

@@ -524,4 +524,6 @@ A. J. Foyt – Auto racing (1957–1997)
 
 https://en.wikipedia.org/wiki/SportsCentury
 
+https://www.espn.com/sportscentury/
 
+https://www.imdb.com/title/tt0281438/

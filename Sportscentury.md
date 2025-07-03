@@ -185,6 +185,95 @@ Speed Skating (2)
 
 100	Jack Johnson	Boxing
 
+#### Olympic sports 16 Athletes     - 12 Track and Field & 2 Swimming/Diving & 2 Speed Skating
+
+6	Jesse Owens	Track and field
+
+7	Jim Thorpe	baseball, football, and track and field.
+
+10	Babe Zaharias	Track and field, Golf
+
+12	Carl Lewis	Track and field
+
+23	Jackie Joyner-Kersee	Track and field
+
+33	Mark Spitz	Swimming
+
+41	Wilma Rudolph	Track and field
+
+46	Eric Heiden	Speed skating, cycling
+
+47	Edwin Moses	Track and field
+
+53	Rafer Johnson	Track and field
+
+54	Greg Louganis	Diving
+
+68	Al Oerter	Track and field
+
+69	Bonnie Blair	Speed skating
+
+78	Bob Mathias	Track and field
+
+91	Bob Beamon	Track and field
+
+96	Michael Johnson	Track and field
+
+
+#### Golf 6 Athletes
+
+9	Jack Nicklaus	Golf
+
+10	Babe Zaharias	Track and field, Golf
+
+29	Arnold Palmer	Golf
+
+38	Ben Hogan	Golf
+
+44	Bobby Jones	Golf
+
+99	Sam Snead	Golf
+
+
+#### Tennis 8 Athletes
+
+19	Martina Navratilova	Tennis
+
+45	Bill Tilden	Tennis
+
+48	Pete Sampras	Tennis
+
+50	Chris Evert	Tennis
+
+59	Billie Jean King	Tennis
+
+65	Althea Gibson	Tennis,
+
+81	Jimmy Connors	Tennis
+
+98	Don Budge	Tennis
+
+
+#### Horse racing 5 Athletes
+
+35	Secretariat	Horse racing
+
+57	Bill Shoemaker	Horse racing
+
+66	Eddie Arcaro	Horse racing
+
+84	Man o' War	Horse racing
+
+97	Citation	Horse racing
+
+
+#### Auto racing 3 Athletes
+
+80	A. J. Foyt	Auto racing
+
+90	Richard Petty	Auto racing
+
+92	Mario Andretti	Auto racing
 
 
 ## Also See:

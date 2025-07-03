@@ -127,6 +127,63 @@ Speed Skating (2)
 
 89	Rogers Hornsby	Baseball
 
+#### Basketball 11 Athletes
+
+1	Michael Jordan	Basketball
+
+13	Wilt Chamberlain	Basketball
+
+17	Magic Johnson	Basketball
+
+18	Bill Russell	Basketball
+
+26	Kareem Abdul-Jabbar	Basketball
+
+30	Larry Bird	Basketball
+
+36	Oscar Robertson	Basketball
+
+43	Julius Erving	Basketball
+
+58	Elgin Baylor	Basketball
+
+62	Jerry West	Basketball
+
+94	Bob Cousy	Basketball
+
+
+
+#### Ice hockey 6 Athletes
+
+5	Wayne Gretzky	Ice hockey
+
+21	Gordie Howe	Ice hockey
+
+31	Bobby Orr	Ice hockey
+
+55	Mario Lemieux	Ice hockey
+
+82	Bobby Hull	Ice hockey
+
+85	Maurice Richard	Ice hockey
+
+
+
+#### Boxing 7 Athletes
+
+3	Muhammad Ali	Boxing
+
+11	Joe Louis	Boxing
+
+24	Sugar Ray Robinson	Boxing
+
+51	Rocky Marciano	Boxing
+
+52	Jack Dempsey	Boxing
+
+87	Henry Armstrong	Boxing
+
+100	Jack Johnson	Boxing
 
 
 

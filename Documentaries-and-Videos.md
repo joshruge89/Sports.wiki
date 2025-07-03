@@ -4,6 +4,8 @@
 
 ## 30 For 30
 
+[30 For 30](30-for-30)
+
 ---
 
 ## SportsCentury
